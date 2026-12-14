@@ -1,0 +1,8 @@
+#Xcode
+DeriverData/build/*.xcuserstatexcuserdata/
+
+#macOS.DS_Store
+
+# Swift Package Manager
+# Secrets
+.env

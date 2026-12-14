@@ -11,22 +11,22 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "MyApp", "target-membership": [ "MyApp" ] },
+    { "kind": "folder", "path": "CleanDemo", "target-membership": [ "CleanDemo" ] },
     { "kind": "folder", "path": "MyAppTests", "target-membership": [ "MyAppTests" ] },
     {
       "kind": "group",
       "name": "Products",
       "children": [
-        { "path": "<PRODUCTS>/MyApp.app", "id": "000000000000000000000120", "type": "wrapper.application", "index": false },
+        { "path": "<PRODUCTS>/CleanDemo.app", "id": "000000000000000000000120", "type": "wrapper.application", "index": false },
         { "path": "<PRODUCTS>/MyAppTests.xctest", "id": "CD04EDD030CFEA4500893582", "type": "wrapper.cfbundle", "index": false },
       ],
     },
   ],
   "targets": [
     {
-      "name": "MyApp",
+      "name": "CleanDemo",
       "id": "000000000000000100000000",
-      "product": "Products/MyApp.app",
+      "product": "Products/CleanDemo.app",
       "product-type": "application",
       "build-phases": [
         "compile-sources",
@@ -71,9 +71,9 @@
       "id": "CD04EDCF30CFEA4500893582",
       "product": "Products/MyAppTests.xctest",
       "product-type": "bundle.unit-test",
-      "test-host-target": "MyApp",
+      "test-host-target": "CleanDemo",
       "dependencies": [
-        "MyApp",
+        "CleanDemo",
       ],
       "build-phases": [
         "compile-sources",
